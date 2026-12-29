@@ -10,10 +10,10 @@ Los archivos están en la [última versión publicada](https://github.com/caprie
 
 | Sistema | Archivo | Cómo se instala |
 | --- | --- | --- |
-| Android 8 o posterior | `Asistentec-1.1.0-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
-| Windows 10 y 11 | `Asistentec-1.1.0-windows-instalador.exe` | Ábrelo y sigue los pasos |
-| Linux Mint, Ubuntu, Debian | `Asistentec-1.1.0-linux-amd64.deb` | Doble clic e Instalar |
-| Otras distribuciones de Linux | `Asistentec-1.1.0-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
+| Android 8 o posterior | `Asistentec-1.2.0-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
+| Windows 10 y 11 | `Asistentec-1.2.0-windows-instalador.exe` | Ábrelo y sigue los pasos |
+| Linux Mint, Ubuntu, Debian | `Asistentec-1.2.0-linux-amd64.deb` | Doble clic e Instalar |
+| Otras distribuciones de Linux | `Asistentec-1.2.0-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
 
 **Aviso azul en Windows.** El instalador no lleva una firma de pago, así que Windows puede decir que protegió tu PC. Pulsa **Más información** y luego **Ejecutar de todas formas**.
 
@@ -24,6 +24,12 @@ Los archivos están en la [última versión publicada](https://github.com/caprie
 1. Toca el micrófono y habla, o escribe. Sin conectar nada ya entiende órdenes como «recuérdame llamar a Ana mañana a las 10» o «apunta comprar pan».
 2. Para conversar de verdad, conecta una IA en la sección **IA**: con una clave (Gemini, OpenAI, Claude, OpenRouter y otras), con una suscripción (solo en el ordenador) o con un modelo de tu propio equipo.
 3. En el ordenador, descarga ahí mismo el oído y las voces naturales para usarlo sin internet.
+
+## Encargos largos
+
+Puedes pedirle varias cosas de una vez. Primero hace un plan, que ves en pantalla, y sigue los pasos en orden hasta el final. Si uno necesita permiso, espera tu respuesta y continúa por donde iba. Si la IA falla un momento, lo vuelve a intentar.
+
+Puedes pararlo cuando quieras. Si algo queda a medias, el botón **Seguir con lo que falta** retoma el encargo sin repetir lo ya hecho.
 
 ## Órdenes desde el teléfono
 
