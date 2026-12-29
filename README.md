@@ -10,10 +10,10 @@ Los archivos están en la [última versión publicada](https://github.com/caprie
 
 | Sistema | Archivo | Cómo se instala |
 | --- | --- | --- |
-| Android 8 o posterior | `Asistentec-1.3.0-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
-| Windows 10 y 11 | `Asistentec-1.3.0-windows-instalador.exe` | Ábrelo y sigue los pasos |
-| Linux Mint, Ubuntu, Debian | `Asistentec-1.3.0-linux-amd64.deb` | Doble clic e Instalar |
-| Otras distribuciones de Linux | `Asistentec-1.3.0-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
+| Android 8 o posterior | `Asistentec-1.3.1-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
+| Windows 10 y 11 | `Asistentec-1.3.1-windows-instalador.exe` | Ábrelo y sigue los pasos |
+| Linux Mint, Ubuntu, Debian | `Asistentec-1.3.1-linux-amd64.deb` | Doble clic e Instalar |
+| Otras distribuciones de Linux | `Asistentec-1.3.1-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
 
 **Aviso azul en Windows.** El instalador no lleva una firma de pago, así que Windows puede decir que protegió tu PC. Pulsa **Más información** y luego **Ejecutar de todas formas**.
 
@@ -39,7 +39,7 @@ Con Asistentec en el ordenador y en el teléfono, puedes hablarle al del ordenad
 2. En el teléfono, abre **Mi PC** y escanea el código.
 3. En el inicio del teléfono, elige **Mi PC** y habla.
 
-El ordenador tiene que estar encendido, con Asistentec abierto (vale con la ventana cerrada), y los dos en la misma red wifi. Lo que hace allí depende de la IA que hayas conectado en el ordenador. Si usas un cortafuegos, permite la entrada 47624, TCP y UDP.
+El ordenador tiene que estar encendido, con Asistentec abierto (vale con la ventana cerrada), y los dos en la misma red: da igual que uno vaya por cable y otro por wifi. Lo que hace allí depende de la IA que hayas conectado en el ordenador. Normalmente no hay que tocar el cortafuegos, porque el ordenador también llama al teléfono. Si aun así no se encuentran, permite la entrada 47624, TCP y UDP.
 
 ## Qué cambia en cada sistema
 
