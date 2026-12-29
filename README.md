@@ -1,6 +1,6 @@
 # Asistentec
 
-Asistente de voz con personaje en 3D para Linux, Windows y Android. Toma notas, apunta tareas y recordatorios, redacta actas, lee y envía correo, trabaja con archivos y mira por la cámara. En el ordenador también puede manejar el ratón y el teclado para hacer tareas por ti, siempre con tu permiso, y recibir órdenes desde tu teléfono.
+Asistente de voz con personaje en 3D para Linux, Windows y Android. Toma notas, apunta tareas y recordatorios, redacta actas, lee y envía correo, trabaja con archivos y mira por la cámara. En el ordenador también puede manejar el ratón y el teclado para hacer tareas por ti, y recibir órdenes desde tu teléfono, que además puede encenderlo.
 
 Puedes ponerle el nombre que quieras y elegir entre cinco personajes: robot, dinosaurio, zorro, panda y pingüina.
 
@@ -10,10 +10,10 @@ Los archivos están en la [última versión publicada](https://github.com/caprie
 
 | Sistema | Archivo | Cómo se instala |
 | --- | --- | --- |
-| Android 8 o posterior | `Asistentec-1.3.1-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
-| Windows 10 y 11 | `Asistentec-1.3.1-windows-instalador.exe` | Ábrelo y sigue los pasos |
-| Linux Mint, Ubuntu, Debian | `Asistentec-1.3.1-linux-amd64.deb` | Doble clic e Instalar |
-| Otras distribuciones de Linux | `Asistentec-1.3.1-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
+| Android 8 o posterior | `Asistentec-1.4.0-android.apk` | Ábrelo en el teléfono. Android pedirá permiso para instalar apps desde ese sitio |
+| Windows 10 y 11 | `Asistentec-1.4.0-windows-instalador.exe` | Ábrelo y sigue los pasos |
+| Linux Mint, Ubuntu, Debian | `Asistentec-1.4.0-linux-amd64.deb` | Doble clic e Instalar |
+| Otras distribuciones de Linux | `Asistentec-1.4.0-linux-x86_64.AppImage` | Permite ejecutarlo en sus propiedades y ábrelo. En Ubuntu usa mejor el `.deb` |
 
 **Aviso azul en Windows.** El instalador no lleva una firma de pago, así que Windows puede decir que protegió tu PC. Pulsa **Más información** y luego **Ejecutar de todas formas**.
 
@@ -39,7 +39,21 @@ Con Asistentec en el ordenador y en el teléfono, puedes hablarle al del ordenad
 2. En el teléfono, abre **Mi PC** y escanea el código.
 3. En el inicio del teléfono, elige **Mi PC** y habla.
 
-El ordenador tiene que estar encendido, con Asistentec abierto (vale con la ventana cerrada), y los dos en la misma red: da igual que uno vaya por cable y otro por wifi. Lo que hace allí depende de la IA que hayas conectado en el ordenador. Normalmente no hay que tocar el cortafuegos, porque el ordenador también llama al teléfono. Si aun así no se encuentran, permite la entrada 47624, TCP y UDP.
+Asistentec tiene que estar abierto en el ordenador (vale con la ventana cerrada), y los dos en la misma red: da igual que uno vaya por cable y otro por wifi. Lo que hace allí depende de la IA que hayas conectado en el ordenador. Normalmente no hay que tocar el cortafuegos, porque el ordenador también llama al teléfono. Si aun así no se encuentran, permite la entrada 47624, TCP y UDP.
+
+### Si el ordenador está apagado o suspendido
+
+Al darle una orden, el teléfono lo enciende, espera a que esté listo y la hace. Hay que prepararlo una vez en el ordenador, en **Teléfono**, con **Encender este ordenador a distancia**.
+
+- Necesita que el ordenador esté conectado al router **por cable** y que el teléfono esté en casa.
+- **Suspendido** suele funcionar tal cual. **Apagado del todo** hay que activar también «Wake on LAN» en la BIOS, y al arrancar pedirá tu contraseña salvo que tengas puesto el inicio de sesión automático.
+- **Sesión bloqueada.** En Linux, **Abrir la sesión para mis órdenes** la abre cuando una orden necesita la pantalla y la vuelve a bloquear dos minutos después de terminar, si nadie usa el ratón. Viene apagado: con él, quien tenga tu teléfono desbloqueado puede abrir el ordenador. Windows no deja que ninguna app lo haga.
+
+## Permisos
+
+Antes de enviar un correo, cambiar un archivo, abrir una página o usar el ratón, te pregunta. Si prefieres que no lo haga, enciende **Hacerlo todo sin pedirme permiso** en **Ajustes**. Vale también para las órdenes del teléfono.
+
+Con esa opción encendida, un error de la IA o una página malintencionada pueden acabar en algo que no querías. Siempre puedes pararlo moviendo el ratón o con Ctrl + Alt + P, y las contraseñas las sigues escribiendo tú.
 
 ## Qué cambia en cada sistema
 
@@ -50,6 +64,8 @@ El ordenador tiene que estar encendido, con Asistentec abierto (vale con la vent
 | Recordatorios con la app cerrada | No | No | Sí |
 | Manejar el ratón, el teclado y las ventanas | Sí, en sesiones X11 | Sí | No |
 | Órdenes desde el teléfono | Las recibe | Las recibe | Las da |
+| Encender el ordenador desde el teléfono | Sí, por cable | Sí, por cable | Lo enciende |
+| Abrir la sesión bloqueada para una orden | Sí, si lo activas | Windows no lo permite | |
 | Entrar con ChatGPT u OpenCode Go, sin clave | Sí | Sí | Sí |
 | Entrar con Grok o GitHub Copilot | Con su programa oficial | Con su programa oficial | A través de tu PC |
 | Conversar sin internet | Sí | Sí | Solo órdenes básicas |
